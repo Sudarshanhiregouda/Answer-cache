@@ -63,29 +63,41 @@ What this shows:
 ## Run it
 
 ```bash
+export APP_API_KEYS="demo:$(openssl rand -hex 24)"   # tenant:key pairs, comma separated
+export KEY="${APP_API_KEYS#demo:}"
 docker compose up --build
 ```
 
 ```bash
 # before calling the model
-curl -s localhost:8080/api/cache/lookup -H 'Content-Type: application/json' \
+curl -s localhost:8080/api/cache/lookup -H "X-API-Key: $KEY" -H 'Content-Type: application/json' \
   -d '{"context":["how do I sort a list in Python"],"query":"and in Go?"}'
 # {"hit":false,"decision":"miss"}
 
 # after the model answers
-curl -s localhost:8080/api/cache/record -H 'Content-Type: application/json' \
+curl -s localhost:8080/api/cache/record -H "X-API-Key: $KEY" -H 'Content-Type: application/json' \
   -d '{"context":["how do I sort a list in Python"],"query":"and in Go?","answer":"Use slices.Sort(xs)"}'
 
-curl -s localhost:8080/api/cache/stats
+curl -s -H "X-API-Key: $KEY" localhost:8080/api/cache/stats
 ```
 
-When a lookup misses but returns `nearestEntryId` and `similarity`, pass both to `record`: that is the label the threshold learns from.
+When a lookup misses but returns `nearestEntryId`, pass it to `record`: that is the label the threshold learns from. The service computes the similarity itself from the stored keys, so a client cannot feed it a false one.
 
 | Setting | Default | Meaning |
 |---|---|---|
 | `answercache.strategy` | `blend` | `query`, `context` or `blend` |
 | `answercache.delta` | `0.02` | Target share of requests that get a wrong cached answer |
 | `answercache.explore-rate` | `0.05` | Share of would-be hits still checked against the model |
+| `answercache.max-entries` | `50000` | Entries kept per tenant; the oldest is dropped first |
+| `answercache.max-labels` | `100000` | Threshold labels kept per tenant; the oldest is dropped first |
+| `APP_API_KEYS` | none | `tenant:key` pairs; required |
+| `APP_MAX_REQUEST_SIZE` | `1MB` | Larger bodies get 413 |
+
+## Security and errors
+
+- **API keys and tenants.** Every call except `/actuator/health` and `/actuator/info` needs an `X-API-Key` header. Each key is a tenant with its own cache and its own learned threshold, so one tenant's cached answers are never served to another. The service refuses to start without a key; only SHA-256 hashes are kept and comparison is constant time.
+- **Bounded memory.** Entries and threshold labels are capped per tenant, and request bodies over the size limit get 413, declared or chunked.
+- **Errors.** Every error is an RFC 9457 problem response. Validation errors list every bad field; unexpected errors are logged with an id and answered with a generic 500.
 
 ## Reproduce the results
 

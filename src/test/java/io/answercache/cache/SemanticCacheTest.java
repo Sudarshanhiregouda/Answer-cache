@@ -49,4 +49,14 @@ class SemanticCacheTest {
         SemanticCache cache = new SemanticCache(new FixedThresholdPolicy(0.9));
         assertThatThrownBy(() -> cache.record(key(1, 0), " ", null, 0)).isInstanceOf(IllegalArgumentException.class);
     }
+
+    @Test
+    void dropsTheOldestEntryPastTheCap() {
+        SemanticCache cache = new SemanticCache(new FixedThresholdPolicy(0.9), 2);
+        Entry first = cache.insert(key(1, 0), "a");
+        cache.insert(key(0, 1), "b");
+        cache.insert(key(1, 1), "c");
+        assertThat(cache.size()).isEqualTo(2);
+        assertThat(cache.find(first.id())).isNull();
+    }
 }

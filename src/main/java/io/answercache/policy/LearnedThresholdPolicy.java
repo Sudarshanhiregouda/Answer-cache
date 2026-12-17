@@ -3,7 +3,9 @@ package io.answercache.policy;
 import io.answercache.cache.Entry;
 import io.answercache.cache.Entry.Observation;
 
+import java.util.ArrayDeque;
 import java.util.ArrayList;
+import java.util.Deque;
 import java.util.List;
 import java.util.Random;
 
@@ -39,7 +41,8 @@ public class LearnedThresholdPolicy implements ThresholdPolicy {
     private final double delta;
     private final double exploreRate;
     private final Random random;
-    private final List<double[]> labels = new ArrayList<>(); // {similarity, correct ? 1 : 0, weight}
+    private final int maxLabels;
+    private final Deque<double[]> labels = new ArrayDeque<>(); // {similarity, correct ? 1 : 0, weight}
     private double globalThreshold = 1.0 + 1e-9;
     private int sinceRefit;
 
@@ -47,6 +50,15 @@ public class LearnedThresholdPolicy implements ThresholdPolicy {
     }
 
     public LearnedThresholdPolicy(double delta, double exploreRate, long seed) {
+        this(delta, exploreRate, seed, Integer.MAX_VALUE);
+    }
+
+    /** Keeps only the newest {@code maxLabels} labels, so memory and refit time stay bounded. */
+    public LearnedThresholdPolicy(double delta, double exploreRate, long seed, int maxLabels) {
+        if (maxLabels < MIN_LABELS) {
+            throw new IllegalArgumentException("maxLabels must be at least " + MIN_LABELS);
+        }
+        this.maxLabels = maxLabels;
         if (delta <= 0 || delta >= 1) {
             throw new IllegalArgumentException("delta must be between 0 and 1");
         }
@@ -79,7 +91,10 @@ public class LearnedThresholdPolicy implements ThresholdPolicy {
     public synchronized void observe(Entry nearest, double similarity, boolean correct) {
         boolean wasExplore = similarity >= servingThreshold(nearest);
         nearest.addObservation(similarity, correct);
-        labels.add(new double[]{similarity, correct ? 1 : 0, wasExplore ? 1 / exploreRate : 1});
+        labels.addLast(new double[]{similarity, correct ? 1 : 0, wasExplore ? 1 / exploreRate : 1});
+        if (labels.size() > maxLabels) {
+            labels.removeFirst();
+        }
         if (!correct) {
             double above = similarity >= NEAR_IDENTICAL ? 2.0 : similarity + VETO_MARGIN;
             double current = nearest.policyState() instanceof Veto v ? v.above() : Double.NEGATIVE_INFINITY;
@@ -87,7 +102,7 @@ public class LearnedThresholdPolicy implements ThresholdPolicy {
         }
         if (++sinceRefit >= REFIT_EVERY) {
             sinceRefit = 0;
-            globalThreshold = fitGlobal(labels, delta);
+            globalThreshold = fitGlobal(new ArrayList<>(labels), delta);
         }
     }
 

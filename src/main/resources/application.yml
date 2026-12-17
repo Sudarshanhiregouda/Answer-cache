@@ -7,9 +7,17 @@ answercache:
   delta: 0.02
   explore-rate: 0.05
   seed: 42
+  max-entries: 50000   # per tenant, oldest dropped first
+  max-labels: 100000   # per tenant, oldest dropped first
 
 management:
   endpoints:
     web:
       exposure:
         include: health,info,metrics
+
+app:
+  # tenant:key pairs, comma separated. Required: the service will not start without one.
+  # Each tenant gets its own cache, so answers never cross between keys.
+  api-keys: ${APP_API_KEYS:}
+  max-request-size: ${APP_MAX_REQUEST_SIZE:1MB}

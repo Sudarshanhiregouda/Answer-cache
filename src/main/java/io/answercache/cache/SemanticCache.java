@@ -3,9 +3,9 @@ package io.answercache.cache;
 import io.answercache.policy.Decision;
 import io.answercache.policy.ThresholdPolicy;
 
-import java.util.ArrayList;
-import java.util.List;
+import java.util.LinkedHashMap;
 import java.util.Locale;
+import java.util.Map;
 import java.util.concurrent.atomic.AtomicLong;
 import java.util.concurrent.locks.ReadWriteLock;
 import java.util.concurrent.locks.ReentrantReadWriteLock;
@@ -13,10 +13,12 @@ import java.util.concurrent.locks.ReentrantReadWriteLock;
 /**
  * An in-memory semantic cache with exact nearest-neighbour search. Exact search keeps results
  * reproducible; at tens of thousands of entries an ANN index (pgvector HNSW, Redis) takes over.
+ * Past {@code maxEntries} the oldest entry is dropped, so memory stays bounded.
  */
 public class SemanticCache {
     private final ThresholdPolicy policy;
-    private final List<Entry> entries = new ArrayList<>();
+    private final int maxEntries;
+    private final Map<Long, Entry> entries = new LinkedHashMap<>();
     private final ReadWriteLock lock = new ReentrantReadWriteLock();
     private final AtomicLong ids = new AtomicLong();
     private final AtomicLong lookups = new AtomicLong();
@@ -34,7 +36,15 @@ public class SemanticCache {
     }
 
     public SemanticCache(ThresholdPolicy policy) {
+        this(policy, Integer.MAX_VALUE);
+    }
+
+    public SemanticCache(ThresholdPolicy policy, int maxEntries) {
+        if (maxEntries < 1) {
+            throw new IllegalArgumentException("maxEntries must be at least 1");
+        }
         this.policy = policy;
+        this.maxEntries = maxEntries;
     }
 
     public ThresholdPolicy policy() {
@@ -47,7 +57,7 @@ public class SemanticCache {
         double bestSim = Double.NEGATIVE_INFINITY;
         lock.readLock().lock();
         try {
-            for (Entry e : entries) {
+            for (Entry e : entries.values()) {
                 double s = Vectors.dot(key, e.key());
                 if (s > bestSim) {
                     bestSim = s;
@@ -93,7 +103,10 @@ public class SemanticCache {
         Entry e = new Entry(ids.incrementAndGet(), key, answer);
         lock.writeLock().lock();
         try {
-            entries.add(e);
+            entries.put(e.id(), e);
+            if (entries.size() > maxEntries) {
+                entries.remove(entries.keySet().iterator().next());
+            }
         } finally {
             lock.writeLock().unlock();
         }
@@ -103,7 +116,7 @@ public class SemanticCache {
     public Entry find(long id) {
         lock.readLock().lock();
         try {
-            return entries.stream().filter(e -> e.id() == id).findFirst().orElse(null);
+            return entries.get(id);
         } finally {
             lock.readLock().unlock();
         }

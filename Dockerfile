@@ -8,7 +8,9 @@ RUN mvn -B -q -DskipTests package
 
 # Run stage
 FROM eclipse-temurin:21-jre
+RUN useradd --system --uid 10001 --no-create-home app
 WORKDIR /app
 COPY --from=build /src/target/answercache-*.jar app.jar
+USER app
 EXPOSE 8080
 ENTRYPOINT ["java", "-jar", "/app/app.jar"]

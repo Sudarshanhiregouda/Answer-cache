@@ -4,5 +4,7 @@ services:
     environment:
       ANSWERCACHE_STRATEGY: blend
       ANSWERCACHE_DELTA: "0.02"
+      # tenant:key pairs. The default is for local use only; set your own for anything shared.
+      APP_API_KEYS: ${APP_API_KEYS:-demo:local-dev-key-change-me}
     ports:
       - "8080:8080"
