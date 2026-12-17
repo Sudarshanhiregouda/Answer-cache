@@ -1,0 +1,15 @@
+spring:
+  application:
+    name: answercache
+
+answercache:
+  strategy: blend
+  delta: 0.02
+  explore-rate: 0.05
+  seed: 42
+
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health,info,metrics

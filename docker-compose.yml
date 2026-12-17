@@ -1,0 +1,8 @@
+services:
+  app:
+    build: .
+    environment:
+      ANSWERCACHE_STRATEGY: blend
+      ANSWERCACHE_DELTA: "0.02"
+    ports:
+      - "8080:8080"

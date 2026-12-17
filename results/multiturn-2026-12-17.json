@@ -1,0 +1,3410 @@
+{
+  "requests" : 3000,
+  "intents" : 120,
+  "orders" : 3,
+  "explore" : 0.05,
+  "deltas" : [ 0.01, 0.02, 0.05, 0.1 ],
+  "rows" : [ {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.5,
+    "hitRate" : 0.9786,
+    "errorRate" : 0.7812,
+    "modelCalls" : 64.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.6956,
+        "hitRate" : 0.9746
+      },
+      "switch_subject" : {
+        "errorRate" : 0.8942,
+        "hitRate" : 0.9884
+      },
+      "switch_task" : {
+        "errorRate" : 0.8407,
+        "hitRate" : 0.9767
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.51,
+    "hitRate" : 0.9777,
+    "errorRate" : 0.7722,
+    "modelCalls" : 67.0,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.6802,
+        "hitRate" : 0.9739
+      },
+      "switch_subject" : {
+        "errorRate" : 0.8893,
+        "hitRate" : 0.9876
+      },
+      "switch_task" : {
+        "errorRate" : 0.8407,
+        "hitRate" : 0.9753
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.52,
+    "hitRate" : 0.9762,
+    "errorRate" : 0.7613,
+    "modelCalls" : 71.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.6618,
+        "hitRate" : 0.9719
+      },
+      "switch_subject" : {
+        "errorRate" : 0.8844,
+        "hitRate" : 0.988
+      },
+      "switch_task" : {
+        "errorRate" : 0.8389,
+        "hitRate" : 0.9731
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.53,
+    "hitRate" : 0.9747,
+    "errorRate" : 0.7526,
+    "modelCalls" : 76.0,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.6485,
+        "hitRate" : 0.9704
+      },
+      "switch_subject" : {
+        "errorRate" : 0.8756,
+        "hitRate" : 0.9862
+      },
+      "switch_task" : {
+        "errorRate" : 0.8394,
+        "hitRate" : 0.9717
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.54,
+    "hitRate" : 0.9732,
+    "errorRate" : 0.7452,
+    "modelCalls" : 80.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.6353,
+        "hitRate" : 0.9679
+      },
+      "switch_subject" : {
+        "errorRate" : 0.8724,
+        "hitRate" : 0.9858
+      },
+      "switch_task" : {
+        "errorRate" : 0.8398,
+        "hitRate" : 0.9713
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.55,
+    "hitRate" : 0.9708,
+    "errorRate" : 0.7311,
+    "modelCalls" : 87.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.6078,
+        "hitRate" : 0.9639
+      },
+      "switch_subject" : {
+        "errorRate" : 0.8733,
+        "hitRate" : 0.9849
+      },
+      "switch_task" : {
+        "errorRate" : 0.8376,
+        "hitRate" : 0.9704
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.56,
+    "hitRate" : 0.9684,
+    "errorRate" : 0.7179,
+    "modelCalls" : 94.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.5808,
+        "hitRate" : 0.9602
+      },
+      "switch_subject" : {
+        "errorRate" : 0.8738,
+        "hitRate" : 0.984
+      },
+      "switch_task" : {
+        "errorRate" : 0.8385,
+        "hitRate" : 0.9695
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.57,
+    "hitRate" : 0.9661,
+    "errorRate" : 0.7072,
+    "modelCalls" : 101.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.5631,
+        "hitRate" : 0.9569
+      },
+      "switch_subject" : {
+        "errorRate" : 0.8716,
+        "hitRate" : 0.984
+      },
+      "switch_task" : {
+        "errorRate" : 0.8336,
+        "hitRate" : 0.9668
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.58,
+    "hitRate" : 0.9648,
+    "errorRate" : 0.7038,
+    "modelCalls" : 105.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.5567,
+        "hitRate" : 0.9562
+      },
+      "switch_subject" : {
+        "errorRate" : 0.8716,
+        "hitRate" : 0.9827
+      },
+      "switch_task" : {
+        "errorRate" : 0.8327,
+        "hitRate" : 0.9641
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.59,
+    "hitRate" : 0.9598,
+    "errorRate" : 0.6783,
+    "modelCalls" : 120.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.5083,
+        "hitRate" : 0.9482
+      },
+      "switch_subject" : {
+        "errorRate" : 0.8729,
+        "hitRate" : 0.9809
+      },
+      "switch_task" : {
+        "errorRate" : 0.8268,
+        "hitRate" : 0.9619
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.6,
+    "hitRate" : 0.9574,
+    "errorRate" : 0.6511,
+    "modelCalls" : 127.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.4592,
+        "hitRate" : 0.9447
+      },
+      "switch_subject" : {
+        "errorRate" : 0.8649,
+        "hitRate" : 0.9796
+      },
+      "switch_task" : {
+        "errorRate" : 0.8246,
+        "hitRate" : 0.961
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.61,
+    "hitRate" : 0.9541,
+    "errorRate" : 0.6299,
+    "modelCalls" : 137.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.4185,
+        "hitRate" : 0.9398
+      },
+      "switch_subject" : {
+        "errorRate" : 0.8613,
+        "hitRate" : 0.9787
+      },
+      "switch_task" : {
+        "errorRate" : 0.825,
+        "hitRate" : 0.9583
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.62,
+    "hitRate" : 0.9519,
+    "errorRate" : 0.6053,
+    "modelCalls" : 144.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.3725,
+        "hitRate" : 0.9367
+      },
+      "switch_subject" : {
+        "errorRate" : 0.8573,
+        "hitRate" : 0.9764
+      },
+      "switch_task" : {
+        "errorRate" : 0.8232,
+        "hitRate" : 0.9578
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.63,
+    "hitRate" : 0.9492,
+    "errorRate" : 0.591,
+    "modelCalls" : 152.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.3442,
+        "hitRate" : 0.933
+      },
+      "switch_subject" : {
+        "errorRate" : 0.8569,
+        "hitRate" : 0.9742
+      },
+      "switch_task" : {
+        "errorRate" : 0.8232,
+        "hitRate" : 0.9569
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.64,
+    "hitRate" : 0.9463,
+    "errorRate" : 0.5812,
+    "modelCalls" : 161.0,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.3251,
+        "hitRate" : 0.9292
+      },
+      "switch_subject" : {
+        "errorRate" : 0.8578,
+        "hitRate" : 0.9707
+      },
+      "switch_task" : {
+        "errorRate" : 0.8214,
+        "hitRate" : 0.9565
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.65,
+    "hitRate" : 0.9436,
+    "errorRate" : 0.5629,
+    "modelCalls" : 169.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.2924,
+        "hitRate" : 0.9259
+      },
+      "switch_subject" : {
+        "errorRate" : 0.8498,
+        "hitRate" : 0.9676
+      },
+      "switch_task" : {
+        "errorRate" : 0.8219,
+        "hitRate" : 0.9551
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.66,
+    "hitRate" : 0.9384,
+    "errorRate" : 0.5407,
+    "modelCalls" : 184.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.2513,
+        "hitRate" : 0.919
+      },
+      "switch_subject" : {
+        "errorRate" : 0.8489,
+        "hitRate" : 0.9658
+      },
+      "switch_task" : {
+        "errorRate" : 0.8165,
+        "hitRate" : 0.9502
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.67,
+    "hitRate" : 0.9356,
+    "errorRate" : 0.5272,
+    "modelCalls" : 193.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.2296,
+        "hitRate" : 0.9155
+      },
+      "switch_subject" : {
+        "errorRate" : 0.8427,
+        "hitRate" : 0.9644
+      },
+      "switch_task" : {
+        "errorRate" : 0.8125,
+        "hitRate" : 0.9471
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.68,
+    "hitRate" : 0.9312,
+    "errorRate" : 0.5173,
+    "modelCalls" : 206.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.2104,
+        "hitRate" : 0.9075
+      },
+      "switch_subject" : {
+        "errorRate" : 0.8413,
+        "hitRate" : 0.964
+      },
+      "switch_task" : {
+        "errorRate" : 0.8129,
+        "hitRate" : 0.9462
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.69,
+    "hitRate" : 0.9229,
+    "errorRate" : 0.5009,
+    "modelCalls" : 231.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.1787,
+        "hitRate" : 0.8929
+      },
+      "switch_subject" : {
+        "errorRate" : 0.8413,
+        "hitRate" : 0.9609
+      },
+      "switch_task" : {
+        "errorRate" : 0.8107,
+        "hitRate" : 0.9453
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.7,
+    "hitRate" : 0.9134,
+    "errorRate" : 0.486,
+    "modelCalls" : 259.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.1522,
+        "hitRate" : 0.8764
+      },
+      "switch_subject" : {
+        "errorRate" : 0.8409,
+        "hitRate" : 0.9596
+      },
+      "switch_task" : {
+        "errorRate" : 0.8048,
+        "hitRate" : 0.9421
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.71,
+    "hitRate" : 0.9074,
+    "errorRate" : 0.4802,
+    "modelCalls" : 277.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.1418,
+        "hitRate" : 0.8651
+      },
+      "switch_subject" : {
+        "errorRate" : 0.84,
+        "hitRate" : 0.9573
+      },
+      "switch_task" : {
+        "errorRate" : 0.8035,
+        "hitRate" : 0.943
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.72,
+    "hitRate" : 0.9007,
+    "errorRate" : 0.4669,
+    "modelCalls" : 298.0,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.1179,
+        "hitRate" : 0.8525
+      },
+      "switch_subject" : {
+        "errorRate" : 0.8338,
+        "hitRate" : 0.956
+      },
+      "switch_task" : {
+        "errorRate" : 0.8044,
+        "hitRate" : 0.9426
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.73,
+    "hitRate" : 0.8916,
+    "errorRate" : 0.4591,
+    "modelCalls" : 325.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.1026,
+        "hitRate" : 0.8357
+      },
+      "switch_subject" : {
+        "errorRate" : 0.8338,
+        "hitRate" : 0.9547
+      },
+      "switch_task" : {
+        "errorRate" : 0.8039,
+        "hitRate" : 0.9412
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.74,
+    "hitRate" : 0.8789,
+    "errorRate" : 0.4507,
+    "modelCalls" : 363.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.088,
+        "hitRate" : 0.8142
+      },
+      "switch_subject" : {
+        "errorRate" : 0.8298,
+        "hitRate" : 0.9493
+      },
+      "switch_task" : {
+        "errorRate" : 0.8035,
+        "hitRate" : 0.939
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.75,
+    "hitRate" : 0.863,
+    "errorRate" : 0.4412,
+    "modelCalls" : 411.0,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0721,
+        "hitRate" : 0.7841
+      },
+      "switch_subject" : {
+        "errorRate" : 0.8267,
+        "hitRate" : 0.948
+      },
+      "switch_task" : {
+        "errorRate" : 0.8008,
+        "hitRate" : 0.9372
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.76,
+    "hitRate" : 0.8461,
+    "errorRate" : 0.4344,
+    "modelCalls" : 461.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0568,
+        "hitRate" : 0.7518
+      },
+      "switch_subject" : {
+        "errorRate" : 0.8267,
+        "hitRate" : 0.9453
+      },
+      "switch_task" : {
+        "errorRate" : 0.8044,
+        "hitRate" : 0.9372
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.77,
+    "hitRate" : 0.8361,
+    "errorRate" : 0.4287,
+    "modelCalls" : 491.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0456,
+        "hitRate" : 0.7346
+      },
+      "switch_subject" : {
+        "errorRate" : 0.828,
+        "hitRate" : 0.9404
+      },
+      "switch_task" : {
+        "errorRate" : 0.8026,
+        "hitRate" : 0.9367
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.78,
+    "hitRate" : 0.8231,
+    "errorRate" : 0.4202,
+    "modelCalls" : 530.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0361,
+        "hitRate" : 0.714
+      },
+      "switch_subject" : {
+        "errorRate" : 0.8133,
+        "hitRate" : 0.9302
+      },
+      "switch_task" : {
+        "errorRate" : 0.8026,
+        "hitRate" : 0.9363
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.79,
+    "hitRate" : 0.8101,
+    "errorRate" : 0.4149,
+    "modelCalls" : 569.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0325,
+        "hitRate" : 0.6937
+      },
+      "switch_subject" : {
+        "errorRate" : 0.7987,
+        "hitRate" : 0.9196
+      },
+      "switch_task" : {
+        "errorRate" : 0.8031,
+        "hitRate" : 0.9358
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.8,
+    "hitRate" : 0.7966,
+    "errorRate" : 0.4112,
+    "modelCalls" : 610.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0276,
+        "hitRate" : 0.6684
+      },
+      "switch_subject" : {
+        "errorRate" : 0.7933,
+        "hitRate" : 0.9156
+      },
+      "switch_task" : {
+        "errorRate" : 0.8035,
+        "hitRate" : 0.9363
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.81,
+    "hitRate" : 0.7832,
+    "errorRate" : 0.4063,
+    "modelCalls" : 650.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0212,
+        "hitRate" : 0.6465
+      },
+      "switch_subject" : {
+        "errorRate" : 0.7916,
+        "hitRate" : 0.9107
+      },
+      "switch_task" : {
+        "errorRate" : 0.7986,
+        "hitRate" : 0.9318
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.82,
+    "hitRate" : 0.7711,
+    "errorRate" : 0.4033,
+    "modelCalls" : 686.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0181,
+        "hitRate" : 0.624
+      },
+      "switch_subject" : {
+        "errorRate" : 0.7911,
+        "hitRate" : 0.9098
+      },
+      "switch_task" : {
+        "errorRate" : 0.7932,
+        "hitRate" : 0.9296
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.83,
+    "hitRate" : 0.7561,
+    "errorRate" : 0.4004,
+    "modelCalls" : 731.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0139,
+        "hitRate" : 0.5954
+      },
+      "switch_subject" : {
+        "errorRate" : 0.7916,
+        "hitRate" : 0.9093
+      },
+      "switch_task" : {
+        "errorRate" : 0.7896,
+        "hitRate" : 0.9273
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.84,
+    "hitRate" : 0.742,
+    "errorRate" : 0.3971,
+    "modelCalls" : 774.0,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0073,
+        "hitRate" : 0.5693
+      },
+      "switch_subject" : {
+        "errorRate" : 0.7929,
+        "hitRate" : 0.9071
+      },
+      "switch_task" : {
+        "errorRate" : 0.7882,
+        "hitRate" : 0.9255
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.85,
+    "hitRate" : 0.73,
+    "errorRate" : 0.396,
+    "modelCalls" : 810.0,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0062,
+        "hitRate" : 0.5457
+      },
+      "switch_subject" : {
+        "errorRate" : 0.7929,
+        "hitRate" : 0.9071
+      },
+      "switch_task" : {
+        "errorRate" : 0.786,
+        "hitRate" : 0.9251
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.86,
+    "hitRate" : 0.706,
+    "errorRate" : 0.3948,
+    "modelCalls" : 882.0,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0042,
+        "hitRate" : 0.4994
+      },
+      "switch_subject" : {
+        "errorRate" : 0.7929,
+        "hitRate" : 0.9071
+      },
+      "switch_task" : {
+        "errorRate" : 0.7851,
+        "hitRate" : 0.9219
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.87,
+    "hitRate" : 0.6892,
+    "errorRate" : 0.3926,
+    "modelCalls" : 932.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 4.0E-4,
+        "hitRate" : 0.4665
+      },
+      "switch_subject" : {
+        "errorRate" : 0.7929,
+        "hitRate" : 0.9071
+      },
+      "switch_task" : {
+        "errorRate" : 0.7838,
+        "hitRate" : 0.921
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.88,
+    "hitRate" : 0.677,
+    "errorRate" : 0.3928,
+    "modelCalls" : 969.0,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 4.0E-4,
+        "hitRate" : 0.4428
+      },
+      "switch_subject" : {
+        "errorRate" : 0.7929,
+        "hitRate" : 0.9071
+      },
+      "switch_task" : {
+        "errorRate" : 0.7847,
+        "hitRate" : 0.9197
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.89,
+    "hitRate" : 0.6672,
+    "errorRate" : 0.3922,
+    "modelCalls" : 998.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0,
+        "hitRate" : 0.4238
+      },
+      "switch_subject" : {
+        "errorRate" : 0.7924,
+        "hitRate" : 0.9067
+      },
+      "switch_task" : {
+        "errorRate" : 0.7838,
+        "hitRate" : 0.9192
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.9,
+    "hitRate" : 0.6561,
+    "errorRate" : 0.3917,
+    "modelCalls" : 1031.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0,
+        "hitRate" : 0.403
+      },
+      "switch_subject" : {
+        "errorRate" : 0.7902,
+        "hitRate" : 0.904
+      },
+      "switch_task" : {
+        "errorRate" : 0.7838,
+        "hitRate" : 0.9192
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.91,
+    "hitRate" : 0.6426,
+    "errorRate" : 0.3901,
+    "modelCalls" : 1072.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0,
+        "hitRate" : 0.3782
+      },
+      "switch_subject" : {
+        "errorRate" : 0.7849,
+        "hitRate" : 0.9013
+      },
+      "switch_task" : {
+        "errorRate" : 0.7829,
+        "hitRate" : 0.9175
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.92,
+    "hitRate" : 0.6276,
+    "errorRate" : 0.3897,
+    "modelCalls" : 1117.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0,
+        "hitRate" : 0.3488
+      },
+      "switch_subject" : {
+        "errorRate" : 0.7831,
+        "hitRate" : 0.9004
+      },
+      "switch_task" : {
+        "errorRate" : 0.7829,
+        "hitRate" : 0.9175
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.93,
+    "hitRate" : 0.6158,
+    "errorRate" : 0.3883,
+    "modelCalls" : 1152.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0,
+        "hitRate" : 0.3291
+      },
+      "switch_subject" : {
+        "errorRate" : 0.7791,
+        "hitRate" : 0.8956
+      },
+      "switch_task" : {
+        "errorRate" : 0.7815,
+        "hitRate" : 0.9148
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.94,
+    "hitRate" : 0.612,
+    "errorRate" : 0.3883,
+    "modelCalls" : 1164.0,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0,
+        "hitRate" : 0.3223
+      },
+      "switch_subject" : {
+        "errorRate" : 0.7791,
+        "hitRate" : 0.8942
+      },
+      "switch_task" : {
+        "errorRate" : 0.7815,
+        "hitRate" : 0.9148
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.95,
+    "hitRate" : 0.6063,
+    "errorRate" : 0.3872,
+    "modelCalls" : 1181.0,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0,
+        "hitRate" : 0.3128
+      },
+      "switch_subject" : {
+        "errorRate" : 0.7747,
+        "hitRate" : 0.8907
+      },
+      "switch_task" : {
+        "errorRate" : 0.7815,
+        "hitRate" : 0.9148
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.96,
+    "hitRate" : 0.5984,
+    "errorRate" : 0.3853,
+    "modelCalls" : 1204.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0,
+        "hitRate" : 0.3019
+      },
+      "switch_subject" : {
+        "errorRate" : 0.7684,
+        "hitRate" : 0.8827
+      },
+      "switch_task" : {
+        "errorRate" : 0.7802,
+        "hitRate" : 0.913
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.97,
+    "hitRate" : 0.5907,
+    "errorRate" : 0.3822,
+    "modelCalls" : 1228.0,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0,
+        "hitRate" : 0.2964
+      },
+      "switch_subject" : {
+        "errorRate" : 0.7636,
+        "hitRate" : 0.8751
+      },
+      "switch_task" : {
+        "errorRate" : 0.7725,
+        "hitRate" : 0.9004
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.98,
+    "hitRate" : 0.5839,
+    "errorRate" : 0.3788,
+    "modelCalls" : 1248.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0,
+        "hitRate" : 0.2933
+      },
+      "switch_subject" : {
+        "errorRate" : 0.756,
+        "hitRate" : 0.8627
+      },
+      "switch_task" : {
+        "errorRate" : 0.7663,
+        "hitRate" : 0.8919
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "fixed",
+    "threshold" : 0.99,
+    "hitRate" : 0.5819,
+    "errorRate" : 0.376,
+    "modelCalls" : 1254.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0,
+        "hitRate" : 0.2933
+      },
+      "switch_subject" : {
+        "errorRate" : 0.7507,
+        "hitRate" : 0.8573
+      },
+      "switch_task" : {
+        "errorRate" : 0.7604,
+        "hitRate" : 0.8892
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "learned",
+    "delta" : 0.01,
+    "hitRate" : 0.2037,
+    "errorRate" : 0.1267,
+    "modelCalls" : 2389.0,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0,
+        "hitRate" : 0.1124
+      },
+      "switch_subject" : {
+        "errorRate" : 0.26,
+        "hitRate" : 0.3009
+      },
+      "switch_task" : {
+        "errorRate" : 0.249,
+        "hitRate" : 0.2907
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "learned",
+    "delta" : 0.02,
+    "hitRate" : 0.1841,
+    "errorRate" : 0.1159,
+    "modelCalls" : 2447.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0,
+        "hitRate" : 0.0989
+      },
+      "switch_subject" : {
+        "errorRate" : 0.2369,
+        "hitRate" : 0.2738
+      },
+      "switch_task" : {
+        "errorRate" : 0.2288,
+        "hitRate" : 0.2665
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "learned",
+    "delta" : 0.05,
+    "hitRate" : 0.0836,
+    "errorRate" : 0.0528,
+    "modelCalls" : 2749.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0,
+        "hitRate" : 0.0434
+      },
+      "switch_subject" : {
+        "errorRate" : 0.1222,
+        "hitRate" : 0.144
+      },
+      "switch_task" : {
+        "errorRate" : 0.0897,
+        "hitRate" : 0.1041
+      }
+    }
+  }, {
+    "strategy" : "query",
+    "policy" : "learned",
+    "delta" : 0.1,
+    "hitRate" : 0.0912,
+    "errorRate" : 0.0524,
+    "modelCalls" : 2726.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 4.0E-4,
+        "hitRate" : 0.0606
+      },
+      "switch_subject" : {
+        "errorRate" : 0.12,
+        "hitRate" : 0.1404
+      },
+      "switch_task" : {
+        "errorRate" : 0.0897,
+        "hitRate" : 0.1036
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.5,
+    "hitRate" : 0.9783,
+    "errorRate" : 0.6963,
+    "modelCalls" : 65.0,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.6306,
+        "hitRate" : 0.9812
+      },
+      "switch_subject" : {
+        "errorRate" : 0.7578,
+        "hitRate" : 0.9787
+      },
+      "switch_task" : {
+        "errorRate" : 0.7676,
+        "hitRate" : 0.9722
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.51,
+    "hitRate" : 0.9771,
+    "errorRate" : 0.6759,
+    "modelCalls" : 68.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.6072,
+        "hitRate" : 0.9799
+      },
+      "switch_subject" : {
+        "errorRate" : 0.7378,
+        "hitRate" : 0.9782
+      },
+      "switch_task" : {
+        "errorRate" : 0.7528,
+        "hitRate" : 0.9704
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.52,
+    "hitRate" : 0.9761,
+    "errorRate" : 0.6662,
+    "modelCalls" : 71.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.5985,
+        "hitRate" : 0.9792
+      },
+      "switch_subject" : {
+        "errorRate" : 0.7258,
+        "hitRate" : 0.9773
+      },
+      "switch_task" : {
+        "errorRate" : 0.7434,
+        "hitRate" : 0.9686
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.53,
+    "hitRate" : 0.9734,
+    "errorRate" : 0.6489,
+    "modelCalls" : 79.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.572,
+        "hitRate" : 0.9772
+      },
+      "switch_subject" : {
+        "errorRate" : 0.72,
+        "hitRate" : 0.9738
+      },
+      "switch_task" : {
+        "errorRate" : 0.7331,
+        "hitRate" : 0.9655
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.54,
+    "hitRate" : 0.973,
+    "errorRate" : 0.6411,
+    "modelCalls" : 81.0,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.5578,
+        "hitRate" : 0.9777
+      },
+      "switch_subject" : {
+        "errorRate" : 0.7102,
+        "hitRate" : 0.9724
+      },
+      "switch_task" : {
+        "errorRate" : 0.7402,
+        "hitRate" : 0.9641
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.55,
+    "hitRate" : 0.9704,
+    "errorRate" : 0.6277,
+    "modelCalls" : 88.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.5342,
+        "hitRate" : 0.9759
+      },
+      "switch_subject" : {
+        "errorRate" : 0.7116,
+        "hitRate" : 0.9698
+      },
+      "switch_task" : {
+        "errorRate" : 0.7326,
+        "hitRate" : 0.9601
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.56,
+    "hitRate" : 0.9666,
+    "errorRate" : 0.6148,
+    "modelCalls" : 100.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.5196,
+        "hitRate" : 0.9719
+      },
+      "switch_subject" : {
+        "errorRate" : 0.704,
+        "hitRate" : 0.9698
+      },
+      "switch_task" : {
+        "errorRate" : 0.7178,
+        "hitRate" : 0.9524
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.57,
+    "hitRate" : 0.9638,
+    "errorRate" : 0.606,
+    "modelCalls" : 108.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.507,
+        "hitRate" : 0.971
+      },
+      "switch_subject" : {
+        "errorRate" : 0.7031,
+        "hitRate" : 0.9667
+      },
+      "switch_task" : {
+        "errorRate" : 0.7088,
+        "hitRate" : 0.9462
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.58,
+    "hitRate" : 0.9602,
+    "errorRate" : 0.5972,
+    "modelCalls" : 119.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.4948,
+        "hitRate" : 0.9684
+      },
+      "switch_subject" : {
+        "errorRate" : 0.6951,
+        "hitRate" : 0.9618
+      },
+      "switch_task" : {
+        "errorRate" : 0.7061,
+        "hitRate" : 0.9421
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.59,
+    "hitRate" : 0.9581,
+    "errorRate" : 0.5857,
+    "modelCalls" : 125.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.4787,
+        "hitRate" : 0.9668
+      },
+      "switch_subject" : {
+        "errorRate" : 0.6951,
+        "hitRate" : 0.96
+      },
+      "switch_task" : {
+        "errorRate" : 0.6922,
+        "hitRate" : 0.9385
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.6,
+    "hitRate" : 0.954,
+    "errorRate" : 0.5657,
+    "modelCalls" : 138.0,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.4559,
+        "hitRate" : 0.9639
+      },
+      "switch_subject" : {
+        "errorRate" : 0.6702,
+        "hitRate" : 0.956
+      },
+      "switch_task" : {
+        "errorRate" : 0.6828,
+        "hitRate" : 0.9318
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.61,
+    "hitRate" : 0.9517,
+    "errorRate" : 0.5502,
+    "modelCalls" : 145.0,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.4278,
+        "hitRate" : 0.9626
+      },
+      "switch_subject" : {
+        "errorRate" : 0.6658,
+        "hitRate" : 0.9511
+      },
+      "switch_task" : {
+        "errorRate" : 0.6819,
+        "hitRate" : 0.93
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.62,
+    "hitRate" : 0.9462,
+    "errorRate" : 0.5393,
+    "modelCalls" : 161.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.4085,
+        "hitRate" : 0.9589
+      },
+      "switch_subject" : {
+        "errorRate" : 0.6609,
+        "hitRate" : 0.944
+      },
+      "switch_task" : {
+        "errorRate" : 0.6819,
+        "hitRate" : 0.9228
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.63,
+    "hitRate" : 0.9393,
+    "errorRate" : 0.5247,
+    "modelCalls" : 182.0,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.3953,
+        "hitRate" : 0.9524
+      },
+      "switch_subject" : {
+        "errorRate" : 0.6436,
+        "hitRate" : 0.9427
+      },
+      "switch_task" : {
+        "errorRate" : 0.6671,
+        "hitRate" : 0.9094
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.64,
+    "hitRate" : 0.9322,
+    "errorRate" : 0.5054,
+    "modelCalls" : 203.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.3683,
+        "hitRate" : 0.9469
+      },
+      "switch_subject" : {
+        "errorRate" : 0.6342,
+        "hitRate" : 0.9369
+      },
+      "switch_task" : {
+        "errorRate" : 0.6537,
+        "hitRate" : 0.8977
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.65,
+    "hitRate" : 0.929,
+    "errorRate" : 0.5039,
+    "modelCalls" : 213.0,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.3714,
+        "hitRate" : 0.9474
+      },
+      "switch_subject" : {
+        "errorRate" : 0.6244,
+        "hitRate" : 0.9302
+      },
+      "switch_task" : {
+        "errorRate" : 0.651,
+        "hitRate" : 0.8905
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.66,
+    "hitRate" : 0.9223,
+    "errorRate" : 0.5067,
+    "modelCalls" : 233.0,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.3736,
+        "hitRate" : 0.9454
+      },
+      "switch_subject" : {
+        "errorRate" : 0.6293,
+        "hitRate" : 0.9236
+      },
+      "switch_task" : {
+        "errorRate" : 0.6528,
+        "hitRate" : 0.8744
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.67,
+    "hitRate" : 0.9127,
+    "errorRate" : 0.5019,
+    "modelCalls" : 262.0,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.3707,
+        "hitRate" : 0.9376
+      },
+      "switch_subject" : {
+        "errorRate" : 0.6262,
+        "hitRate" : 0.9142
+      },
+      "switch_task" : {
+        "errorRate" : 0.6424,
+        "hitRate" : 0.8605
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.68,
+    "hitRate" : 0.9038,
+    "errorRate" : 0.4967,
+    "modelCalls" : 288.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.3685,
+        "hitRate" : 0.9323
+      },
+      "switch_subject" : {
+        "errorRate" : 0.6147,
+        "hitRate" : 0.9022
+      },
+      "switch_task" : {
+        "errorRate" : 0.6375,
+        "hitRate" : 0.8475
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.69,
+    "hitRate" : 0.8942,
+    "errorRate" : 0.4897,
+    "modelCalls" : 317.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.3652,
+        "hitRate" : 0.9252
+      },
+      "switch_subject" : {
+        "errorRate" : 0.6053,
+        "hitRate" : 0.8911
+      },
+      "switch_task" : {
+        "errorRate" : 0.6254,
+        "hitRate" : 0.8345
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.7,
+    "hitRate" : 0.885,
+    "errorRate" : 0.4808,
+    "modelCalls" : 345.0,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.3592,
+        "hitRate" : 0.9208
+      },
+      "switch_subject" : {
+        "errorRate" : 0.5956,
+        "hitRate" : 0.88
+      },
+      "switch_task" : {
+        "errorRate" : 0.6115,
+        "hitRate" : 0.8174
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.71,
+    "hitRate" : 0.874,
+    "errorRate" : 0.4752,
+    "modelCalls" : 378.0,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.3592,
+        "hitRate" : 0.9133
+      },
+      "switch_subject" : {
+        "errorRate" : 0.5827,
+        "hitRate" : 0.8671
+      },
+      "switch_task" : {
+        "errorRate" : 0.6021,
+        "hitRate" : 0.8013
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.72,
+    "hitRate" : 0.863,
+    "errorRate" : 0.4671,
+    "modelCalls" : 411.0,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.3528,
+        "hitRate" : 0.9078
+      },
+      "switch_subject" : {
+        "errorRate" : 0.5738,
+        "hitRate" : 0.8569
+      },
+      "switch_task" : {
+        "errorRate" : 0.5913,
+        "hitRate" : 0.7784
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.73,
+    "hitRate" : 0.8518,
+    "errorRate" : 0.457,
+    "modelCalls" : 444.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.3422,
+        "hitRate" : 0.8978
+      },
+      "switch_subject" : {
+        "errorRate" : 0.5591,
+        "hitRate" : 0.8471
+      },
+      "switch_task" : {
+        "errorRate" : 0.5868,
+        "hitRate" : 0.7631
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.74,
+    "hitRate" : 0.8371,
+    "errorRate" : 0.4458,
+    "modelCalls" : 488.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.3364,
+        "hitRate" : 0.8859
+      },
+      "switch_subject" : {
+        "errorRate" : 0.5413,
+        "hitRate" : 0.8329
+      },
+      "switch_task" : {
+        "errorRate" : 0.5711,
+        "hitRate" : 0.7425
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.75,
+    "hitRate" : 0.8183,
+    "errorRate" : 0.4359,
+    "modelCalls" : 545.0,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.3386,
+        "hitRate" : 0.875
+      },
+      "switch_subject" : {
+        "errorRate" : 0.52,
+        "hitRate" : 0.8058
+      },
+      "switch_task" : {
+        "errorRate" : 0.5482,
+        "hitRate" : 0.716
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.76,
+    "hitRate" : 0.8038,
+    "errorRate" : 0.423,
+    "modelCalls" : 588.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.3263,
+        "hitRate" : 0.8649
+      },
+      "switch_subject" : {
+        "errorRate" : 0.5089,
+        "hitRate" : 0.7933
+      },
+      "switch_task" : {
+        "errorRate" : 0.5325,
+        "hitRate" : 0.6904
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.77,
+    "hitRate" : 0.7838,
+    "errorRate" : 0.408,
+    "modelCalls" : 648.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.3271,
+        "hitRate" : 0.854
+      },
+      "switch_subject" : {
+        "errorRate" : 0.4836,
+        "hitRate" : 0.7676
+      },
+      "switch_task" : {
+        "errorRate" : 0.4957,
+        "hitRate" : 0.6577
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.78,
+    "hitRate" : 0.761,
+    "errorRate" : 0.3906,
+    "modelCalls" : 717.0,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.3183,
+        "hitRate" : 0.841
+      },
+      "switch_subject" : {
+        "errorRate" : 0.4613,
+        "hitRate" : 0.7378
+      },
+      "switch_task" : {
+        "errorRate" : 0.4657,
+        "hitRate" : 0.6223
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.79,
+    "hitRate" : 0.7378,
+    "errorRate" : 0.376,
+    "modelCalls" : 786.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.3176,
+        "hitRate" : 0.8261
+      },
+      "switch_subject" : {
+        "errorRate" : 0.4396,
+        "hitRate" : 0.7173
+      },
+      "switch_task" : {
+        "errorRate" : 0.4302,
+        "hitRate" : 0.5792
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.8,
+    "hitRate" : 0.7139,
+    "errorRate" : 0.3584,
+    "modelCalls" : 858.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.3068,
+        "hitRate" : 0.8104
+      },
+      "switch_subject" : {
+        "errorRate" : 0.4249,
+        "hitRate" : 0.6893
+      },
+      "switch_task" : {
+        "errorRate" : 0.3961,
+        "hitRate" : 0.5428
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.81,
+    "hitRate" : 0.6872,
+    "errorRate" : 0.336,
+    "modelCalls" : 938.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.2851,
+        "hitRate" : 0.7885
+      },
+      "switch_subject" : {
+        "errorRate" : 0.4027,
+        "hitRate" : 0.652
+      },
+      "switch_task" : {
+        "errorRate" : 0.3719,
+        "hitRate" : 0.5173
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.82,
+    "hitRate" : 0.6573,
+    "errorRate" : 0.3123,
+    "modelCalls" : 1028.0,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.2701,
+        "hitRate" : 0.766
+      },
+      "switch_subject" : {
+        "errorRate" : 0.3662,
+        "hitRate" : 0.6129
+      },
+      "switch_task" : {
+        "errorRate" : 0.3437,
+        "hitRate" : 0.4818
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.83,
+    "hitRate" : 0.6296,
+    "errorRate" : 0.2854,
+    "modelCalls" : 1111.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.253,
+        "hitRate" : 0.7516
+      },
+      "switch_subject" : {
+        "errorRate" : 0.3369,
+        "hitRate" : 0.5733
+      },
+      "switch_task" : {
+        "errorRate" : 0.2992,
+        "hitRate" : 0.4388
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.84,
+    "hitRate" : 0.6027,
+    "errorRate" : 0.2586,
+    "modelCalls" : 1192.0,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.2318,
+        "hitRate" : 0.7339
+      },
+      "switch_subject" : {
+        "errorRate" : 0.3058,
+        "hitRate" : 0.5378
+      },
+      "switch_task" : {
+        "errorRate" : 0.2651,
+        "hitRate" : 0.402
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.85,
+    "hitRate" : 0.5676,
+    "errorRate" : 0.2336,
+    "modelCalls" : 1297.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.2079,
+        "hitRate" : 0.7036
+      },
+      "switch_subject" : {
+        "errorRate" : 0.2778,
+        "hitRate" : 0.4916
+      },
+      "switch_task" : {
+        "errorRate" : 0.2409,
+        "hitRate" : 0.3683
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.86,
+    "hitRate" : 0.5281,
+    "errorRate" : 0.2128,
+    "modelCalls" : 1415.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.1911,
+        "hitRate" : 0.6649
+      },
+      "switch_subject" : {
+        "errorRate" : 0.2578,
+        "hitRate" : 0.4511
+      },
+      "switch_task" : {
+        "errorRate" : 0.2113,
+        "hitRate" : 0.3284
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.87,
+    "hitRate" : 0.4971,
+    "errorRate" : 0.1892,
+    "modelCalls" : 1508.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.1697,
+        "hitRate" : 0.6366
+      },
+      "switch_subject" : {
+        "errorRate" : 0.2396,
+        "hitRate" : 0.416
+      },
+      "switch_task" : {
+        "errorRate" : 0.1781,
+        "hitRate" : 0.2961
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.88,
+    "hitRate" : 0.4613,
+    "errorRate" : 0.1646,
+    "modelCalls" : 1616.0,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.1513,
+        "hitRate" : 0.6025
+      },
+      "switch_subject" : {
+        "errorRate" : 0.208,
+        "hitRate" : 0.3764
+      },
+      "switch_task" : {
+        "errorRate" : 0.1476,
+        "hitRate" : 0.2607
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.89,
+    "hitRate" : 0.4231,
+    "errorRate" : 0.1363,
+    "modelCalls" : 1730.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.1272,
+        "hitRate" : 0.5689
+      },
+      "switch_subject" : {
+        "errorRate" : 0.1796,
+        "hitRate" : 0.3324
+      },
+      "switch_task" : {
+        "errorRate" : 0.1113,
+        "hitRate" : 0.2189
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.9,
+    "hitRate" : 0.3896,
+    "errorRate" : 0.1109,
+    "modelCalls" : 1831.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.1013,
+        "hitRate" : 0.5355
+      },
+      "switch_subject" : {
+        "errorRate" : 0.1573,
+        "hitRate" : 0.2991
+      },
+      "switch_task" : {
+        "errorRate" : 0.0834,
+        "hitRate" : 0.1848
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.91,
+    "hitRate" : 0.3546,
+    "errorRate" : 0.086,
+    "modelCalls" : 1936.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0714,
+        "hitRate" : 0.4972
+      },
+      "switch_subject" : {
+        "errorRate" : 0.136,
+        "hitRate" : 0.2631
+      },
+      "switch_task" : {
+        "errorRate" : 0.0651,
+        "hitRate" : 0.1575
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.92,
+    "hitRate" : 0.3216,
+    "errorRate" : 0.0658,
+    "modelCalls" : 2035.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0493,
+        "hitRate" : 0.4572
+      },
+      "switch_subject" : {
+        "errorRate" : 0.1133,
+        "hitRate" : 0.2324
+      },
+      "switch_task" : {
+        "errorRate" : 0.0511,
+        "hitRate" : 0.1364
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.93,
+    "hitRate" : 0.2918,
+    "errorRate" : 0.0499,
+    "modelCalls" : 2124.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.031,
+        "hitRate" : 0.422
+      },
+      "switch_subject" : {
+        "errorRate" : 0.0978,
+        "hitRate" : 0.2004
+      },
+      "switch_task" : {
+        "errorRate" : 0.0399,
+        "hitRate" : 0.1198
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.94,
+    "hitRate" : 0.2749,
+    "errorRate" : 0.0377,
+    "modelCalls" : 2175.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0159,
+        "hitRate" : 0.4112
+      },
+      "switch_subject" : {
+        "errorRate" : 0.0893,
+        "hitRate" : 0.1756
+      },
+      "switch_task" : {
+        "errorRate" : 0.0296,
+        "hitRate" : 0.0987
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.95,
+    "hitRate" : 0.2501,
+    "errorRate" : 0.027,
+    "modelCalls" : 2249.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0075,
+        "hitRate" : 0.3919
+      },
+      "switch_subject" : {
+        "errorRate" : 0.0778,
+        "hitRate" : 0.1476
+      },
+      "switch_task" : {
+        "errorRate" : 0.0153,
+        "hitRate" : 0.0659
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.96,
+    "hitRate" : 0.2359,
+    "errorRate" : 0.0211,
+    "modelCalls" : 2292.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0046,
+        "hitRate" : 0.3791
+      },
+      "switch_subject" : {
+        "errorRate" : 0.0676,
+        "hitRate" : 0.1329
+      },
+      "switch_task" : {
+        "errorRate" : 0.0076,
+        "hitRate" : 0.0493
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.97,
+    "hitRate" : 0.2222,
+    "errorRate" : 0.0149,
+    "modelCalls" : 2333.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 9.0E-4,
+        "hitRate" : 0.3696
+      },
+      "switch_subject" : {
+        "errorRate" : 0.0529,
+        "hitRate" : 0.1089
+      },
+      "switch_task" : {
+        "errorRate" : 0.0049,
+        "hitRate" : 0.0377
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.98,
+    "hitRate" : 0.2108,
+    "errorRate" : 0.0088,
+    "modelCalls" : 2367.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0,
+        "hitRate" : 0.3652
+      },
+      "switch_subject" : {
+        "errorRate" : 0.0338,
+        "hitRate" : 0.0791
+      },
+      "switch_task" : {
+        "errorRate" : 0.0013,
+        "hitRate" : 0.0305
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "fixed",
+    "threshold" : 0.99,
+    "hitRate" : 0.2001,
+    "errorRate" : 0.0027,
+    "modelCalls" : 2399.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0,
+        "hitRate" : 0.3667
+      },
+      "switch_subject" : {
+        "errorRate" : 0.0107,
+        "hitRate" : 0.0387
+      },
+      "switch_task" : {
+        "errorRate" : 0.0,
+        "hitRate" : 0.0251
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "learned",
+    "delta" : 0.01,
+    "hitRate" : 0.186,
+    "errorRate" : 0.0043,
+    "modelCalls" : 2442.0,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0,
+        "hitRate" : 0.3344
+      },
+      "switch_subject" : {
+        "errorRate" : 0.0164,
+        "hitRate" : 0.0462
+      },
+      "switch_task" : {
+        "errorRate" : 9.0E-4,
+        "hitRate" : 0.026
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "learned",
+    "delta" : 0.02,
+    "hitRate" : 0.2094,
+    "errorRate" : 0.013,
+    "modelCalls" : 2371.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0031,
+        "hitRate" : 0.3535
+      },
+      "switch_subject" : {
+        "errorRate" : 0.0427,
+        "hitRate" : 0.0893
+      },
+      "switch_task" : {
+        "errorRate" : 0.0031,
+        "hitRate" : 0.0386
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "learned",
+    "delta" : 0.05,
+    "hitRate" : 0.2892,
+    "errorRate" : 0.0586,
+    "modelCalls" : 2132.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.04,
+        "hitRate" : 0.4138
+      },
+      "switch_subject" : {
+        "errorRate" : 0.1084,
+        "hitRate" : 0.2071
+      },
+      "switch_task" : {
+        "errorRate" : 0.0458,
+        "hitRate" : 0.1193
+      }
+    }
+  }, {
+    "strategy" : "context",
+    "policy" : "learned",
+    "delta" : 0.1,
+    "hitRate" : 0.3947,
+    "errorRate" : 0.1231,
+    "modelCalls" : 1816.0,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.1084,
+        "hitRate" : 0.5351
+      },
+      "switch_subject" : {
+        "errorRate" : 0.172,
+        "hitRate" : 0.3107
+      },
+      "switch_task" : {
+        "errorRate" : 0.1036,
+        "hitRate" : 0.1947
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.5,
+    "hitRate" : 0.9658,
+    "errorRate" : 0.6598,
+    "modelCalls" : 102.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.5839,
+        "hitRate" : 0.9746
+      },
+      "switch_subject" : {
+        "errorRate" : 0.7156,
+        "hitRate" : 0.9644
+      },
+      "switch_task" : {
+        "errorRate" : 0.7573,
+        "hitRate" : 0.9493
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.51,
+    "hitRate" : 0.9622,
+    "errorRate" : 0.6518,
+    "modelCalls" : 113.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.5804,
+        "hitRate" : 0.9721
+      },
+      "switch_subject" : {
+        "errorRate" : 0.6978,
+        "hitRate" : 0.9587
+      },
+      "switch_task" : {
+        "errorRate" : 0.7501,
+        "hitRate" : 0.9457
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.52,
+    "hitRate" : 0.9588,
+    "errorRate" : 0.632,
+    "modelCalls" : 123.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.5536,
+        "hitRate" : 0.9677
+      },
+      "switch_subject" : {
+        "errorRate" : 0.6844,
+        "hitRate" : 0.956
+      },
+      "switch_task" : {
+        "errorRate" : 0.738,
+        "hitRate" : 0.9435
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.53,
+    "hitRate" : 0.9566,
+    "errorRate" : 0.6117,
+    "modelCalls" : 130.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.5282,
+        "hitRate" : 0.9655
+      },
+      "switch_subject" : {
+        "errorRate" : 0.6676,
+        "hitRate" : 0.9524
+      },
+      "switch_task" : {
+        "errorRate" : 0.7245,
+        "hitRate" : 0.9426
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.54,
+    "hitRate" : 0.9528,
+    "errorRate" : 0.5844,
+    "modelCalls" : 141.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.4875,
+        "hitRate" : 0.9639
+      },
+      "switch_subject" : {
+        "errorRate" : 0.6493,
+        "hitRate" : 0.9449
+      },
+      "switch_task" : {
+        "errorRate" : 0.7156,
+        "hitRate" : 0.9381
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.55,
+    "hitRate" : 0.9491,
+    "errorRate" : 0.5764,
+    "modelCalls" : 152.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.4771,
+        "hitRate" : 0.9624
+      },
+      "switch_subject" : {
+        "errorRate" : 0.6533,
+        "hitRate" : 0.9387
+      },
+      "switch_task" : {
+        "errorRate" : 0.7003,
+        "hitRate" : 0.9327
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.56,
+    "hitRate" : 0.9448,
+    "errorRate" : 0.5592,
+    "modelCalls" : 165.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.4672,
+        "hitRate" : 0.9593
+      },
+      "switch_subject" : {
+        "errorRate" : 0.6227,
+        "hitRate" : 0.9311
+      },
+      "switch_task" : {
+        "errorRate" : 0.6819,
+        "hitRate" : 0.9291
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.57,
+    "hitRate" : 0.9408,
+    "errorRate" : 0.5474,
+    "modelCalls" : 177.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.4517,
+        "hitRate" : 0.9571
+      },
+      "switch_subject" : {
+        "errorRate" : 0.6151,
+        "hitRate" : 0.9231
+      },
+      "switch_task" : {
+        "errorRate" : 0.6734,
+        "hitRate" : 0.9255
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.58,
+    "hitRate" : 0.9383,
+    "errorRate" : 0.53,
+    "modelCalls" : 185.0,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.4289,
+        "hitRate" : 0.9551
+      },
+      "switch_subject" : {
+        "errorRate" : 0.6053,
+        "hitRate" : 0.9218
+      },
+      "switch_task" : {
+        "errorRate" : 0.659,
+        "hitRate" : 0.921
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.59,
+    "hitRate" : 0.9313,
+    "errorRate" : 0.5036,
+    "modelCalls" : 206.0,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.3889,
+        "hitRate" : 0.9478
+      },
+      "switch_subject" : {
+        "errorRate" : 0.5982,
+        "hitRate" : 0.9156
+      },
+      "switch_task" : {
+        "errorRate" : 0.6406,
+        "hitRate" : 0.9139
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.6,
+    "hitRate" : 0.9209,
+    "errorRate" : 0.4826,
+    "modelCalls" : 237.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.361,
+        "hitRate" : 0.9418
+      },
+      "switch_subject" : {
+        "errorRate" : 0.5884,
+        "hitRate" : 0.9
+      },
+      "switch_task" : {
+        "errorRate" : 0.6223,
+        "hitRate" : 0.8995
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.61,
+    "hitRate" : 0.9146,
+    "errorRate" : 0.4622,
+    "modelCalls" : 256.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.3442,
+        "hitRate" : 0.9367
+      },
+      "switch_subject" : {
+        "errorRate" : 0.556,
+        "hitRate" : 0.8907
+      },
+      "switch_task" : {
+        "errorRate" : 0.607,
+        "hitRate" : 0.8937
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.62,
+    "hitRate" : 0.9034,
+    "errorRate" : 0.4366,
+    "modelCalls" : 289.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.3161,
+        "hitRate" : 0.9263
+      },
+      "switch_subject" : {
+        "errorRate" : 0.5307,
+        "hitRate" : 0.8813
+      },
+      "switch_task" : {
+        "errorRate" : 0.5859,
+        "hitRate" : 0.8793
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.63,
+    "hitRate" : 0.8943,
+    "errorRate" : 0.4166,
+    "modelCalls" : 317.0,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.2882,
+        "hitRate" : 0.9204
+      },
+      "switch_subject" : {
+        "errorRate" : 0.5222,
+        "hitRate" : 0.8702
+      },
+      "switch_task" : {
+        "errorRate" : 0.5702,
+        "hitRate" : 0.8659
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.64,
+    "hitRate" : 0.8831,
+    "errorRate" : 0.3946,
+    "modelCalls" : 350.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.2716,
+        "hitRate" : 0.9151
+      },
+      "switch_subject" : {
+        "errorRate" : 0.5013,
+        "hitRate" : 0.8564
+      },
+      "switch_task" : {
+        "errorRate" : 0.5361,
+        "hitRate" : 0.8452
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.65,
+    "hitRate" : 0.8744,
+    "errorRate" : 0.3743,
+    "modelCalls" : 376.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.2526,
+        "hitRate" : 0.9089
+      },
+      "switch_subject" : {
+        "errorRate" : 0.4787,
+        "hitRate" : 0.8436
+      },
+      "switch_task" : {
+        "errorRate" : 0.5159,
+        "hitRate" : 0.8358
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.66,
+    "hitRate" : 0.8597,
+    "errorRate" : 0.3428,
+    "modelCalls" : 421.0,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.2121,
+        "hitRate" : 0.8971
+      },
+      "switch_subject" : {
+        "errorRate" : 0.4533,
+        "hitRate" : 0.8236
+      },
+      "switch_task" : {
+        "errorRate" : 0.4962,
+        "hitRate" : 0.8201
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.67,
+    "hitRate" : 0.8476,
+    "errorRate" : 0.3186,
+    "modelCalls" : 457.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.194,
+        "hitRate" : 0.8914
+      },
+      "switch_subject" : {
+        "errorRate" : 0.4249,
+        "hitRate" : 0.8071
+      },
+      "switch_task" : {
+        "errorRate" : 0.4639,
+        "hitRate" : 0.7995
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.68,
+    "hitRate" : 0.8326,
+    "errorRate" : 0.29,
+    "modelCalls" : 502.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.1712,
+        "hitRate" : 0.8817
+      },
+      "switch_subject" : {
+        "errorRate" : 0.4004,
+        "hitRate" : 0.7942
+      },
+      "switch_task" : {
+        "errorRate" : 0.4195,
+        "hitRate" : 0.7716
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.69,
+    "hitRate" : 0.8074,
+    "errorRate" : 0.2606,
+    "modelCalls" : 577.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.1418,
+        "hitRate" : 0.8564
+      },
+      "switch_subject" : {
+        "errorRate" : 0.384,
+        "hitRate" : 0.772
+      },
+      "switch_task" : {
+        "errorRate" : 0.3769,
+        "hitRate" : 0.7438
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.7,
+    "hitRate" : 0.7857,
+    "errorRate" : 0.2357,
+    "modelCalls" : 643.0,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.121,
+        "hitRate" : 0.8388
+      },
+      "switch_subject" : {
+        "errorRate" : 0.3529,
+        "hitRate" : 0.7391
+      },
+      "switch_task" : {
+        "errorRate" : 0.3499,
+        "hitRate" : 0.725
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.71,
+    "hitRate" : 0.7634,
+    "errorRate" : 0.215,
+    "modelCalls" : 709.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.1126,
+        "hitRate" : 0.8253
+      },
+      "switch_subject" : {
+        "errorRate" : 0.3196,
+        "hitRate" : 0.7031
+      },
+      "switch_task" : {
+        "errorRate" : 0.3172,
+        "hitRate" : 0.699
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.72,
+    "hitRate" : 0.739,
+    "errorRate" : 0.1876,
+    "modelCalls" : 783.0,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.094,
+        "hitRate" : 0.8054
+      },
+      "switch_subject" : {
+        "errorRate" : 0.2818,
+        "hitRate" : 0.6764
+      },
+      "switch_task" : {
+        "errorRate" : 0.2822,
+        "hitRate" : 0.6676
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.73,
+    "hitRate" : 0.7102,
+    "errorRate" : 0.1677,
+    "modelCalls" : 869.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0818,
+        "hitRate" : 0.7804
+      },
+      "switch_subject" : {
+        "errorRate" : 0.2582,
+        "hitRate" : 0.6404
+      },
+      "switch_task" : {
+        "errorRate" : 0.2503,
+        "hitRate" : 0.6384
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.74,
+    "hitRate" : 0.6846,
+    "errorRate" : 0.1501,
+    "modelCalls" : 946.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0717,
+        "hitRate" : 0.7558
+      },
+      "switch_subject" : {
+        "errorRate" : 0.2311,
+        "hitRate" : 0.6129
+      },
+      "switch_task" : {
+        "errorRate" : 0.2275,
+        "hitRate" : 0.6124
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.75,
+    "hitRate" : 0.6522,
+    "errorRate" : 0.1294,
+    "modelCalls" : 1043.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0588,
+        "hitRate" : 0.7248
+      },
+      "switch_subject" : {
+        "errorRate" : 0.1964,
+        "hitRate" : 0.5716
+      },
+      "switch_task" : {
+        "errorRate" : 0.205,
+        "hitRate" : 0.5864
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.76,
+    "hitRate" : 0.6179,
+    "errorRate" : 0.1104,
+    "modelCalls" : 1146.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0451,
+        "hitRate" : 0.6881
+      },
+      "switch_subject" : {
+        "errorRate" : 0.1738,
+        "hitRate" : 0.536
+      },
+      "switch_task" : {
+        "errorRate" : 0.179,
+        "hitRate" : 0.5581
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.77,
+    "hitRate" : 0.5891,
+    "errorRate" : 0.0958,
+    "modelCalls" : 1232.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0338,
+        "hitRate" : 0.6649
+      },
+      "switch_subject" : {
+        "errorRate" : 0.1556,
+        "hitRate" : 0.4938
+      },
+      "switch_task" : {
+        "errorRate" : 0.1611,
+        "hitRate" : 0.5316
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.78,
+    "hitRate" : 0.5569,
+    "errorRate" : 0.0832,
+    "modelCalls" : 1329.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0279,
+        "hitRate" : 0.6379
+      },
+      "switch_subject" : {
+        "errorRate" : 0.1373,
+        "hitRate" : 0.4538
+      },
+      "switch_task" : {
+        "errorRate" : 0.1409,
+        "hitRate" : 0.4966
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.79,
+    "hitRate" : 0.5298,
+    "errorRate" : 0.0739,
+    "modelCalls" : 1410.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0246,
+        "hitRate" : 0.6162
+      },
+      "switch_subject" : {
+        "errorRate" : 0.1244,
+        "hitRate" : 0.4236
+      },
+      "switch_task" : {
+        "errorRate" : 0.1229,
+        "hitRate" : 0.4616
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.8,
+    "hitRate" : 0.4943,
+    "errorRate" : 0.0613,
+    "modelCalls" : 1517.0,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0201,
+        "hitRate" : 0.5873
+      },
+      "switch_subject" : {
+        "errorRate" : 0.1022,
+        "hitRate" : 0.3818
+      },
+      "switch_task" : {
+        "errorRate" : 0.1036,
+        "hitRate" : 0.4195
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.81,
+    "hitRate" : 0.4634,
+    "errorRate" : 0.0484,
+    "modelCalls" : 1609.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0119,
+        "hitRate" : 0.562
+      },
+      "switch_subject" : {
+        "errorRate" : 0.0813,
+        "hitRate" : 0.3418
+      },
+      "switch_task" : {
+        "errorRate" : 0.0893,
+        "hitRate" : 0.3863
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.82,
+    "hitRate" : 0.4349,
+    "errorRate" : 0.04,
+    "modelCalls" : 1695.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0111,
+        "hitRate" : 0.5348
+      },
+      "switch_subject" : {
+        "errorRate" : 0.0618,
+        "hitRate" : 0.3062
+      },
+      "switch_task" : {
+        "errorRate" : 0.0767,
+        "hitRate" : 0.362
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.83,
+    "hitRate" : 0.4041,
+    "errorRate" : 0.032,
+    "modelCalls" : 1787.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0084,
+        "hitRate" : 0.5096
+      },
+      "switch_subject" : {
+        "errorRate" : 0.0511,
+        "hitRate" : 0.2764
+      },
+      "switch_task" : {
+        "errorRate" : 0.0606,
+        "hitRate" : 0.319
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.84,
+    "hitRate" : 0.377,
+    "errorRate" : 0.0214,
+    "modelCalls" : 1869.0,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0015,
+        "hitRate" : 0.4906
+      },
+      "switch_subject" : {
+        "errorRate" : 0.0311,
+        "hitRate" : 0.2347
+      },
+      "switch_task" : {
+        "errorRate" : 0.052,
+        "hitRate" : 0.2903
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.85,
+    "hitRate" : 0.3466,
+    "errorRate" : 0.0166,
+    "modelCalls" : 1960.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0015,
+        "hitRate" : 0.4696
+      },
+      "switch_subject" : {
+        "errorRate" : 0.0244,
+        "hitRate" : 0.1982
+      },
+      "switch_task" : {
+        "errorRate" : 0.039,
+        "hitRate" : 0.2467
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.86,
+    "hitRate" : 0.3042,
+    "errorRate" : 0.0111,
+    "modelCalls" : 2087.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 9.0E-4,
+        "hitRate" : 0.4289
+      },
+      "switch_subject" : {
+        "errorRate" : 0.016,
+        "hitRate" : 0.1627
+      },
+      "switch_task" : {
+        "errorRate" : 0.0269,
+        "hitRate" : 0.1943
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.87,
+    "hitRate" : 0.2754,
+    "errorRate" : 0.007,
+    "modelCalls" : 2173.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0,
+        "hitRate" : 0.4008
+      },
+      "switch_subject" : {
+        "errorRate" : 0.0076,
+        "hitRate" : 0.1387
+      },
+      "switch_task" : {
+        "errorRate" : 0.0206,
+        "hitRate" : 0.1593
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.88,
+    "hitRate" : 0.2502,
+    "errorRate" : 0.0042,
+    "modelCalls" : 2249.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0,
+        "hitRate" : 0.378
+      },
+      "switch_subject" : {
+        "errorRate" : 0.0049,
+        "hitRate" : 0.1129
+      },
+      "switch_task" : {
+        "errorRate" : 0.0121,
+        "hitRate" : 0.1297
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.89,
+    "hitRate" : 0.2296,
+    "errorRate" : 0.002,
+    "modelCalls" : 2311.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0,
+        "hitRate" : 0.3612
+      },
+      "switch_subject" : {
+        "errorRate" : 9.0E-4,
+        "hitRate" : 0.0849
+      },
+      "switch_task" : {
+        "errorRate" : 0.0072,
+        "hitRate" : 0.1086
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.9,
+    "hitRate" : 0.2153,
+    "errorRate" : 0.002,
+    "modelCalls" : 2354.0,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0,
+        "hitRate" : 0.3464
+      },
+      "switch_subject" : {
+        "errorRate" : 9.0E-4,
+        "hitRate" : 0.0698
+      },
+      "switch_task" : {
+        "errorRate" : 0.0072,
+        "hitRate" : 0.0965
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.91,
+    "hitRate" : 0.1987,
+    "errorRate" : 0.0011,
+    "modelCalls" : 2404.0,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0,
+        "hitRate" : 0.3305
+      },
+      "switch_subject" : {
+        "errorRate" : 4.0E-4,
+        "hitRate" : 0.0542
+      },
+      "switch_task" : {
+        "errorRate" : 0.004,
+        "hitRate" : 0.0772
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.92,
+    "hitRate" : 0.1809,
+    "errorRate" : 0.001,
+    "modelCalls" : 2457.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0,
+        "hitRate" : 0.3024
+      },
+      "switch_subject" : {
+        "errorRate" : 4.0E-4,
+        "hitRate" : 0.0467
+      },
+      "switch_task" : {
+        "errorRate" : 0.0036,
+        "hitRate" : 0.07
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.93,
+    "hitRate" : 0.1681,
+    "errorRate" : 7.0E-4,
+    "modelCalls" : 2495.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0,
+        "hitRate" : 0.2849
+      },
+      "switch_subject" : {
+        "errorRate" : 4.0E-4,
+        "hitRate" : 0.0436
+      },
+      "switch_task" : {
+        "errorRate" : 0.0022,
+        "hitRate" : 0.057
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.94,
+    "hitRate" : 0.1607,
+    "errorRate" : 1.0E-4,
+    "modelCalls" : 2518.0,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0,
+        "hitRate" : 0.278
+      },
+      "switch_subject" : {
+        "errorRate" : 4.0E-4,
+        "hitRate" : 0.0364
+      },
+      "switch_task" : {
+        "errorRate" : 0.0,
+        "hitRate" : 0.048
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.95,
+    "hitRate" : 0.1522,
+    "errorRate" : 0.0,
+    "modelCalls" : 2543.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0,
+        "hitRate" : 0.2699
+      },
+      "switch_subject" : {
+        "errorRate" : 0.0,
+        "hitRate" : 0.0249
+      },
+      "switch_task" : {
+        "errorRate" : 0.0,
+        "hitRate" : 0.0422
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.96,
+    "hitRate" : 0.1451,
+    "errorRate" : 0.0,
+    "modelCalls" : 2564.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0,
+        "hitRate" : 0.261
+      },
+      "switch_subject" : {
+        "errorRate" : 0.0,
+        "hitRate" : 0.0222
+      },
+      "switch_task" : {
+        "errorRate" : 0.0,
+        "hitRate" : 0.0341
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.97,
+    "hitRate" : 0.1403,
+    "errorRate" : 0.0,
+    "modelCalls" : 2579.0,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0,
+        "hitRate" : 0.2559
+      },
+      "switch_subject" : {
+        "errorRate" : 0.0,
+        "hitRate" : 0.0178
+      },
+      "switch_task" : {
+        "errorRate" : 0.0,
+        "hitRate" : 0.0296
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.98,
+    "hitRate" : 0.1363,
+    "errorRate" : 0.0,
+    "modelCalls" : 2591.0,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0,
+        "hitRate" : 0.2537
+      },
+      "switch_subject" : {
+        "errorRate" : 0.0,
+        "hitRate" : 0.012
+      },
+      "switch_task" : {
+        "errorRate" : 0.0,
+        "hitRate" : 0.0238
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "fixed",
+    "threshold" : 0.99,
+    "hitRate" : 0.1352,
+    "errorRate" : 0.0,
+    "modelCalls" : 2594.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0,
+        "hitRate" : 0.2537
+      },
+      "switch_subject" : {
+        "errorRate" : 0.0,
+        "hitRate" : 0.0111
+      },
+      "switch_task" : {
+        "errorRate" : 0.0,
+        "hitRate" : 0.0202
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "learned",
+    "delta" : 0.01,
+    "hitRate" : 0.2122,
+    "errorRate" : 0.0034,
+    "modelCalls" : 2363.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0,
+        "hitRate" : 0.3187
+      },
+      "switch_subject" : {
+        "errorRate" : 0.004,
+        "hitRate" : 0.0933
+      },
+      "switch_task" : {
+        "errorRate" : 0.0099,
+        "hitRate" : 0.1162
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "learned",
+    "delta" : 0.02,
+    "hitRate" : 0.2842,
+    "errorRate" : 0.0154,
+    "modelCalls" : 2147.3333,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0038,
+        "hitRate" : 0.3895
+      },
+      "switch_subject" : {
+        "errorRate" : 0.0262,
+        "hitRate" : 0.1676
+      },
+      "switch_task" : {
+        "errorRate" : 0.0283,
+        "hitRate" : 0.1884
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "learned",
+    "delta" : 0.05,
+    "hitRate" : 0.3657,
+    "errorRate" : 0.0257,
+    "modelCalls" : 1903.0,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0051,
+        "hitRate" : 0.4751
+      },
+      "switch_subject" : {
+        "errorRate" : 0.0369,
+        "hitRate" : 0.2356
+      },
+      "switch_task" : {
+        "errorRate" : 0.0561,
+        "hitRate" : 0.275
+      }
+    }
+  }, {
+    "strategy" : "blend",
+    "policy" : "learned",
+    "delta" : 0.1,
+    "hitRate" : 0.5408,
+    "errorRate" : 0.0879,
+    "modelCalls" : 1377.6667,
+    "byKind" : {
+      "standalone" : {
+        "errorRate" : 0.0347,
+        "hitRate" : 0.6253
+      },
+      "switch_subject" : {
+        "errorRate" : 0.1378,
+        "hitRate" : 0.4364
+      },
+      "switch_task" : {
+        "errorRate" : 0.1454,
+        "hitRate" : 0.4747
+      }
+    }
+  } ]
+}
